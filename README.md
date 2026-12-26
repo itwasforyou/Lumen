@@ -68,7 +68,7 @@ Lumen renders its own image every frame. It casts rays into your workspace, so i
 - Neon parts glow and feed bloom.
 - Blur bloom post process.
 - Pixel style is built in. Low resolution plus pixel resampling gives a retro look. Smooth resampling gives a soft look.
-- Press `F` to toggle the first person camera lock.
+- Press `F` to toggle the first person camera lock. (Straight up doesnt work btw; or lags that badly that i dont see the change)
 - All settings live in one file, `Config`.
 
 ## Requirements
