@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=7FC8FF&center=true&vCenter=true&width=700&lines=Real+time+CPU+ray+tracing+for+Roblox+Studio;Written+in+Luau.+No+plugins.+No+GPU.;Shadows,+mirrors,+sky,+fog,+Neon+glow+and+bloom.;Laggy+by+design.+Free+to+use.;Contribute+to+the+official+repo!" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=7FC8FF&center=true&vCenter=true&width=700&lines=Real+time+CPU+ray+tracing+for+Roblox+Studio;Written+in+Luau.+No+plugins.+No+GPU.;Shadows,+mirrors,+sky,+fog,+Neon+glow+and+bloom." alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 # Lumen
 
-Real time CPU ray tracer for Roblox Studio. Written in Luau. No plugins, no external tools, no GPU.
+Real time CPU ray tracer for Roblox Studio. Written in Luau.
 
 Lumen renders its own image every frame. It casts rays into your workspace, so it makes real shadows, real mirror reflections, a real sky and sun, fog, Neon glow and bloom. The result is drawn on an EditableImage and shown in a full screen ImageLabel.
 
@@ -60,7 +60,7 @@ Lumen renders its own image every frame. It casts rays into your workspace, so i
 ## Features
 
 - Real time ray tracing with parallel Luau. Up to 16 Actor workers render tiles at the same time.
-- EditableImage output on a full screen ImageLabel, with a HUD that shows resolution, FPS and frame time.
+- EditableImage output on a full screen ImageLabel, with a UI that shows resolution, FPS and frame time.
 - Sun and sky model with a gradient sky.
 - Sun shadows (shadow rays).
 - Mirror reflections (reflection rays up to `MaxBounces`).
