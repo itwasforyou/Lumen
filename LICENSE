@@ -1,0 +1,142 @@
+LUMEN COMMUNITY LICENSE 1.0
+
+Copyright (c) 2026 itwasforyou
+Official repo: https://github.com/itwasforyou/Lumen
+
+Read this license before you use, copy, share, modify or fork Lumen.
+
+1. WHAT THIS LICENSE IS
+
+This license makes Lumen free to use, study, modify and share in a fair way.
+It is not an OSI approved open source license, because it does not allow
+commercial use. Lumen is source available for the community.
+
+2. DEFINITIONS
+
+"Lumen" means the Lumen ray tracer, all of its source files, and this license.
+"Author" means itwasforyou.
+"Official Repo" means https://github.com/itwasforyou/Lumen.
+"You" means any person or group that uses, copies, modifies, shares or forks Lumen.
+"Fork" means any copy of Lumen, modified or not, that you share with others.
+"Commercial Use" means any use that earns money or other value, for example
+selling, paywalls, paid access, game passes, subscriptions, paid models,
+paid plugins, paid tutorials, sponsored showcases or paid client work
+where Lumen is the product or a main feature.
+"Credit Header" means the exact credit block shown in the README under
+"Credits and file headers", containing "Lumen", "Github: itwasforyou/Lumen"
+and "Author: itwasforyou".
+"Fork Header" means the exact fork block shown in the README under
+"Fork header", containing "Lumen - Fork by : <username>".
+
+3. WHAT YOU MAY DO
+
+3.1 Free use: You may use Lumen in Roblox experiences for free.
+
+3.2 Learn and modify: You may read the source, learn from it and modify it
+for your own use.
+
+3.3 Share: You may share Lumen or a modified copy with others for free,
+including in Roblox places and repos, only if all conditions in section 4 are met.
+
+3.4 Contribute: You may send changes to the Official Repo as a pull request.
+Contributing to the Official Repo is the preferred way to improve Lumen.
+
+4. CONDITIONS FOR ANY COPY, MODIFIED COPY, SHARE OR FORK
+
+4.1 Credit Header: Keep the full Credit Header, byte for byte, at the top of
+every Lumen file. Do not remove it. Do not change it. Do not hide it.
+
+4.2 Fork Header: If you share a modified copy, replace or extend the top
+header with the Fork Header. Put "Lumen - Fork by : <username>" with your real
+GitHub username. Keep the original credit block inside the Fork Header.
+List your changes under "Changes in fork" in every file you changed.
+
+4.3 Same license: Every copy and Fork must be released under this exact
+license. You may not add extra rules that block others from doing what this
+license allows.
+
+4.4 Link: Every copy and Fork must link to the Official Repo and say that the
+Official Repo is the latest, safe and official version.
+
+4.5 No official claim: A Fork may not call itself "official", "original" or
+"by the author". It must be clear that it is a fork.
+
+4.6 No endorsement: You may not claim the Author supports, sponsors or
+endorses your copy or your project.
+
+5. WHAT YOU MAY NOT DO
+
+5.1 No selling: You may not sell Lumen, any part of it, or any copy of it.
+
+5.2 No resale: You may not resell Lumen as a product, asset, model, plugin,
+template, bundle or service.
+
+5.3 No Commercial Use: You may not use Lumen, or any work where Lumen is the
+product or a main feature, for Commercial Use without written permission
+from the Author. Free experiences with no paywalls tied to Lumen are allowed.
+
+5.4 No paywalls: You may not put Lumen behind paid access, game passes,
+subscriptions, premium content or any paywall.
+
+5.5 No credit removal: You may not share, publish or redistribute Lumen or
+any copy with the Credits removed, changed, shortened, moved out of sight,
+or hidden.
+
+5.6 No reshare without credit: You may not reshare Lumen or a copy without
+the Credit Header, the Fork Header (for forks), this license and a link to
+the Official Repo.
+
+5.7 No ownership claim: You may not claim Lumen or any copy as your own work.
+
+5.8 No relicensing: You may not relicense Lumen or any copy under a different
+license, closed or open.
+
+5.9 No paid contributions: You may not charge for changes to Lumen or for
+access to a Fork.
+
+6. FORKS
+
+6.1 Forking is allowed only under this license. It is not the preferred path.
+
+6.2 The preferred path is to open an issue or pull request on the Official
+Repo, so the whole community gets one safe, official version and one credit.
+
+6.3 A Fork must follow section 4 and section 5. A Fork that breaks any rule
+loses its rights under this license.
+
+7. CONTRIBUTIONS
+
+7.1 By sending a pull request to the Official Repo, you give the Author a
+permanent, free, worldwide right to use, merge, modify and release your
+contribution as part of Lumen under this license.
+
+7.2 You keep credit for your contribution in the repo history.
+
+7.3 Do not send code you did not write, or code you copied from a project
+that does not allow it.
+
+8. TERMINATION
+
+8.1 If you break this license, your rights under it end at once.
+
+8.2 If your rights end, you must stop using, sharing and distributing Lumen
+and all copies, and remove them from where you published them.
+
+8.3 The Author may give permission, in writing, to fix a broken rule. That
+permission applies only to the person who asked and only for what is written.
+
+9. PERMISSION REQUESTS
+
+To ask for commercial use, a special exception or anything else, open an issue
+on the Official Repo: https://github.com/itwasforyou/Lumen
+
+10. NO WARRANTY
+
+Lumen is provided "as is", without warranty of any kind. The Author is not
+liable for any damage, data loss, lost revenue, bans or other loss caused by
+Lumen. Roblox can change its APIs at any time and Lumen can stop working.
+
+11. WHOLE AGREEMENT
+
+This license is the whole agreement about Lumen. If any part of it is found
+invalid, the other parts stay in force.
