@@ -25,6 +25,11 @@
 
 # Lumen
 
+> [!IMPORTANT]
+> This README has been written with help of AI. (Im not writing this at 5 a.m or something, nor can i design READMEs well.)
+> Lumen has NOT been tested on high settings yet.
+> When tested on 256x144 it looked cool due to the Pixelization; so i decided to release it as is.
+
 Real time CPU ray tracer for Roblox Studio. Written in Luau.
 
 Lumen renders its own image every frame. It casts rays into your workspace, so it makes real shadows, real mirror reflections, a real sky and sun, fog, Neon glow and bloom. The result is drawn on an EditableImage and shown in a full screen ImageLabel.
