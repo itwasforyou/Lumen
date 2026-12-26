@@ -161,7 +161,7 @@ UserInputService.InputBegan:Connect(function(input, gameProcessed)
 		return
 	end
 	
-	if input.KeyCode == Config.ToggleKey then
+	if input.KeyCode == Config.Toggle then
 		setActive(not active)
 	end
 end)
